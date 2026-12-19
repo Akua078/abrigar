@@ -109,7 +109,7 @@ The World of Abrigar is a massive one, full of life and danger. Hills and trees,
 
 <div>
     <figure className="lrgImg">
-    ![Jungle Rose](/img/world/frostLily.png)
+    ![Frost Lilies](/img/world/frostLily.png)
     </figure>
 </div>
 
@@ -119,6 +119,19 @@ The World of Abrigar is a massive one, full of life and danger. Hills and trees,
     Native to the snowy plains of Balbia, frost lilies hold religious significance in their beauty. Frost lilies are resilient flowers that can grow even in snowy wastes, and have even been spotted growing in ice. They draw nutrients from the weave itself, and are faintly magical, smelling of vanilla to an ordinary nose but much more to the attuned. Followers of Bisu are known to use these flowers as a symbol of the cold goddess, to bury their dead with them, and decorate with them at weddings. 
 </div>
 
+</div>
+
+<div className = "c_right">
+<div>
+    ## Grave Bells
+
+    Grave Bells are little, purple flowers that grow in places where agony once was, but has been replaced with peace. Battlefields run empty, forgotten cemeteries, or the locations of tragedies. They get their name from their bell-like appearance. Grave Bells are often used for adorning a deceased person in their coffin, especially if that person died suddenly or unexpectedly. 
+</div>
+<div>
+    <figure className="lrgImg">
+    ![A Grave Bell](/img/world/graveBell.png)
+    </figure>
+</div>
 </div>
 
 </div>

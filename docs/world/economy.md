@@ -48,7 +48,7 @@ The economy of Abrigar changes constantly. From major states battling for trade 
 <div className="c2">
 <div>
     <figure className="nrmlImage">
-    ![Western Loop](/img/world/northRoutes.png)
+    ![The Northern Strait](/img/world/northRoutes.png)
     </figure> 
 </div>
 <div>

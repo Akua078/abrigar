@@ -5,14 +5,19 @@ title: Map
 
 <div className = "standard">
 # The Map of Abrigar
-<div className="tiny"> Version 1.11.2</div>
+<div className="tiny"> Version 1.11.3</div>
 
-![1.11.2 Political Map](/img/world/1.11.2Map.png)
-![1.11.2 Geographical Map](/img/world/1.11.2Geo.png)
+![1.11.3 Political Map](/img/world/1.11.3Map.png)
+![1.11.3 Geographical Map](/img/world/1.11.2Geo.png)
 
 ## Changelog
 
 <div className="centered_list">
+## Version 1.11.3
+ - Added Texocolton to Farith
+ - Added Biyakli to The Whispering Woods
+ - Added Caligo
+
 ## Version 1.11.2
  - Added Grambe to Lewe
 
