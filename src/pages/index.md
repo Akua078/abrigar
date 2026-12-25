@@ -22,7 +22,7 @@ import Link from '@docusaurus/Link';
 This site serves as a living archive of the world of Abrigar. Within these pages you will find its history, cultures, myths, conflicts, and the forces that have shaped it. Think of it as a public record of what is known, studied, and believed within the world itself. 
 The information here reflects what a well-read scholar or attentive citizen of Abrigar might reasonably know. Secrets uncovered through specific campaigns or individual characters are treated differently, and are noted as such when applicable. 
 All entries are presented in the context of the Year 573 PC, the year 'Legacy of Shadow' and 'Skeleton Crew' begin. 
-Not everything recorded here is true, and not every truth is recorded here. This archive represents what is commonly accepted, debated, or rumored amongst the people of Abrigar. Some entries may be incomplete or vague . History is imperfect. Knowledge is evolving. There is always more to uncover. 
+Not everything recorded here is true, and not every truth is recorded here. This archive represents what is commonly accepted, debated, or rumored amongst the people of Abrigar. Some entries may be incomplete or vague. History is imperfect. Knowledge is evolving. There is always more to uncover. 
 Explore freely, and enjoy the show.
 
 --Akua
