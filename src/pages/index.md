@@ -13,7 +13,7 @@ import Link from '@docusaurus/Link';
 
 <AbrigarHeader
   title=" "
-  image="/img/tempHeader.png"
+  image="/img/header.png"
 />
 
 

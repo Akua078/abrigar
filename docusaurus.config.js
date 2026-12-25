@@ -6,7 +6,7 @@ import {themes as prismThemes} from 'prism-react-renderer';
 const config = {
   title: 'Abrigar',
   tagline: 'Welcome, wandering Soul',
-  favicon: 'img/Abrigar Logo.png',
+  favicon: 'img/logo2.png',
 
   future: {
     v4: false,
@@ -52,7 +52,7 @@ const config = {
     navbar: {
       logo: {
         alt: 'Abrigar Logo',
-        src: 'img/Abrigar Logo.png',
+        src: 'img/logo2.png',
       },
       title: 'Abrigar',
 
