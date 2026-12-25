@@ -43,7 +43,7 @@ const config = {
   ],
 
   themeConfig: {
-    image: "./static/img/AbrigarGreetingCard.png",
+    image: "./img/AbrigarGreetingCard.png",
 
     colorMode: {
       respectPrefersColorScheme: true,
