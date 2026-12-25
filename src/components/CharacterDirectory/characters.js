@@ -9,7 +9,7 @@ const characters = [
     path: "/docs/characters/iapyx_maluna",
   },
   {
-    name: "Micheal Maluna",
+    name: "Michael Maluna",
     basics: "Famed Artificer",
     desc: "Legendary Warrior",
     image: "/img/characters/cards/michaelMaluna.png",

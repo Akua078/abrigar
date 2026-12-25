@@ -69,7 +69,7 @@ Fratera is known as a sister nation to Minera, the two engaging in constant trad
   </div><div>
   ## Capital - 'Golden' Dorado
 
-  Dorado, nicknamed 'Golden' Dorado, is the capital city of  Minera. It is known for its tight security and valuable commodities, and is easily the busiest city in Abrigar. Dorado claims a huge amount of naval trade, rivaled only by Portgaard in service of the mainland. The city is built with shining gold and marble, with beautiful architecture and towering spires overlooking the shining sea and bustling ports. The walls are built so high it is impossible to see the top when standing at their feet, and the gates are guarded by only the strongest warriors. To merchants, Dorado isa safe haven, a bustling city of opportunity. To thieves, Dorado is the ultimate gamble, because in Dorado, the punishment for theft of any kind, from grand larceny to pickpocketing, is death. 
+  Dorado, nicknamed 'Golden' Dorado, is the capital city of  Minera. It is known for its tight security and valuable commodities, and is easily the busiest city in Abrigar. Dorado claims a huge amount of naval trade, rivaled only by Portgaard in service of the mainland. The city is built with shining gold and marble, with beautiful architecture and towering spires overlooking the shining sea and bustling ports. The walls are built so high it is impossible to see the top when standing at their feet, and the gates are guarded by only the strongest warriors. To merchants, Dorado is a safe haven, a bustling city of opportunity. To thieves, Dorado is the ultimate gamble, because in Dorado, the punishment for theft of any kind, from grand larceny to pickpocketing, is death. 
 </div>
 
 <div>

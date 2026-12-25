@@ -50,7 +50,7 @@ Elijah acted naively, but with heart, acting as the emotional center of the grou
 
 Marlamin Arulo was the first to join The Seven, seeking glory and reputation for himself. He was known as a fantastic wizard, second only to Elijah Maluna himself, and also from Stellae, Fratera. He studied hard to learn many fields of arcana, proficient in a great many spells, but specializing in conjuration, specifically teleportation.
 
-Marlamin was hundreds of years old, ancient, even for an elf. His exact age is unknown, as he typically dodges the question. Marlamin was known for being unpredictable, but often very wise. He was often described as 'cooky' or 'wild', but his magics saved The Seven several times.
+Marlamin was hundreds of years old, ancient, even for an elf. His exact age is unknown, as he typically dodges the question. Marlamin was known for being unpredictable, but often very wise. He was often described as 'kooky' or 'wild', but his magics saved The Seven several times.
 </div>
 
 </div>

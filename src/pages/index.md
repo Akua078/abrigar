@@ -49,7 +49,7 @@ There are many pantheons of Gods in Abrigar, The Greek and The Norse being the m
 
 ## The Timeline
 
-You may have noticed that years in Abrigar are denoted by the letters 'PC' or 'BC'. While you (the players) haven't discovered the exact meaning of these letters, they are agreed upon and used by almost every culture and every God in Abrigar. The actual reason for this is unknown to the general public, as the different Pantheons don't tend to agree, but nonetheless it is agreed upon and used nearly universally, and therefore followed without question.
+You may have noticed that years in Abrigar are denoted by the letters 'PC' or 'BC'. While the wider world haven't discovered the exact meaning of these letters, they are agreed upon and used by almost every culture and every God in Abrigar. The actual reason for this is unknown to the general public, as the different Pantheons don't tend to agree, but nonetheless it is agreed upon and used nearly universally, and therefore followed without question.
 
 This section will be updated eventually, so apologies for the absence of information. If you have a specific question you can ask your favorite Dungeon Master, but He might not be able to give you a straight answer until you discover for yourself what these letters mean.
 

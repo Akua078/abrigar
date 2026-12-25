@@ -130,7 +130,7 @@ For 'Skeleton Crew', it became necessary to create a ruleset for naval combat, s
 <div>
     ### Combat
 
-    Standard cannonballs do 50 bludgeoning damage. It takes a bonus action to load a cannon, and an action to fire it. Upon firing, a creature should make a tanged weapon attack using STR or DEX. Cannons have a range of (300/1200) feet. If a player is proficient with water vehicles they may add their Proficiency Bonus to the attack roll. 
+    Standard cannonballs do 50 bludgeoning damage. It takes a bonus action to load a cannon, and an action to fire it. Upon firing, a creature should make a ranged weapon attack using STR or DEX. Cannons have a range of (300/1200) feet. If a player is proficient with water vehicles they may add their Proficiency Bonus to the attack roll. 
 
     Each component has its own AC, which are all upgradable either as a group or as individual components, as the upgrade describes
 
@@ -144,7 +144,7 @@ For 'Skeleton Crew', it became necessary to create a ruleset for naval combat, s
 
     When sails take damage, they move the ship with less speed. The ship will move only at half speed if the sails are below half their maximum hit points, and the ship will not move via wind at all if the sails are at 0hp. This multiplier is taken into account after weather, usually. Some speed modifiers, such as an ocean current, may be added after these modifiers.
 
-    Standard Cannons have 50 hp. When they reach 0 hp they can no longer fire. If they were already loaded, they explode and deal 2d4 fire damage to every creature within five feet, or half damage if a creature succeeds a DC:12 DEX save. A creature automatically this save if they are under the incapacitated or prone conditions. This explosion is capable of damaging other ship components provided they are in range.
+    Standard Cannons have 50 hp. When they reach 0 hp they can no longer fire. If they were already loaded, they explode and deal 2d4 fire damage to every creature within five feet, or half damage if a creature succeeds a DC:12 DEX save. A creature automatically fails this save if they are under the incapacitated or prone conditions. This explosion is capable of damaging other ship components provided they are in range.
 
     As stated in the combat section, the ship begins to sink when the hull reaches 0hp.
 </div>

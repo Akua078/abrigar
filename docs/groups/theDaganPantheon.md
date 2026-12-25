@@ -66,7 +66,7 @@ She almost never appears as a humanoid figure. Her form is seen in towering wall
 ## Ilo
 
 <figure>
-        ![Bisu](/img/characters/iloFull.png)
+        ![Ilo](/img/characters/iloFull.png)
 </figure>
 
 Ilo is the oldest patience in Abrigar, a goddess who has never once been in a hurry. Where Bisu commands and Dahhk devours, Ilo simply continues, growth and rot treated as the same breath, in and out, forever. Farmers who till composted soil, midwives who bury the afterbirth beneath a sapling, the old who choose to be buried standing so a tree might grow through them, all of this is Ilo's quiet doctrine: nothing is wasted, nothing is wasted, nothing is wasted.

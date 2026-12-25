@@ -35,7 +35,7 @@ The World of Abrigar has a deep, rich history. Full of cataclysms, wars, charact
   <div>
     ## The Formation Age
 
-    The Formation Age refers to the period of time where nations were forming in Abrigar for the first time. Large collections of people began to form, drawn to resources, strength, or locations of strategic interest. These groups began to form an identity, and nations sprouted from there. The first nations were, as far as historians can tell, were large, sparsely connected, and composed of collections of these smaller groups. They were often led by an individual or small group, and warred with other groups based on the allegiances of their leaders. The common folk had little say. 
+    The Formation Age refers to the period of time where nations were forming in Abrigar for the first time. Large collections of people began to form, drawn to resources, strength, or locations of strategic interest. These groups began to form an identity, and nations sprouted from there. The first nations were, as far as historians can tell, large, sparsely connected, and composed of collections of these smaller groups. They were often led by an individual or small group, and warred with other groups based on the allegiances of their leaders. The common folk had little say. 
 
   </div>
   <figure className="lrgImg">

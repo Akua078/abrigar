@@ -20,7 +20,9 @@ Arutu is a region defined by its sprawling countryside, a tapestry of rolling fi
 
 In the northern reaches of Arutu, two large lakes Ironscale and Silver Shoal Lake, dominate the landscape. Here, vibrant fishing communities thrive, their lives intricately tied to the rhythms of the water. Nets are cast at dawn, and the harbors buzz with the activity of seasoned fishermen returning with their daily catch.
 
-However, beneath this veneer of pastoral tranquility lies the firm hand of military governance. General Thrain Blackheart's influence permeates every aspect of Arutu's society. Garrisons stand watch over key settlements, and the presence of soldiers is a constant reminder of the region's controlled environment. The capital city, Regiment City, serves as the nerve center of this military power, its imposing structures a symbol of unwavering authority.
+However, beneath this veneer of pastoral tranquility lies the firm hand of military governance. General Thrain Blackheart's influence permeates every aspect of Arutu's society. Garrisons stand watch over key settlements, and the presence of soldiers is a constant reminder of the region's controlled environment. The capital city, Regiment City, serves as the nerve center of this military power, its imposing structures a symbol of unwavering authority. 
+
+Now, though, General Thrain Blackheart has been overthrown by his son, the new General Dorian Blackheart. General Dorian Blackheart has been dismantling his father's cruelty ever since. 
 </div>
 
 <div className="c2">
@@ -49,7 +51,7 @@ However, beneath this veneer of pastoral tranquility lies the firm hand of milit
   <div>
   ## Government 
 
-  Arutu is run by a militant government lead by the general of the nation and managed by his 4 captains who rule the different regions in the nation. These four captains each rule a province of Arutu, after being chosen by The General and report directly to him, following his orders and laws.
+  Arutu is run by a militant government lead by the general of the nation, currently General Dorian Blackheart, and managed by his 4 captains who rule the different regions in the nation. These four captains each rule a province of Arutu, after being chosen by The General and report directly to him, following his orders and laws.
 
   The Captains have a fair amount of autonomy in their provinces, though The General still maintains control of the Captains themselves. The General controls the Province of Kalb, where Regiment City and Blackheart Manor reside, and oversees the government of the nation as a whole, as well as planning and running wars, usually against Eplem.
   </div>
@@ -63,7 +65,7 @@ However, beneath this veneer of pastoral tranquility lies the firm hand of milit
 
 Arutu’s international relations are defined by simmering hostility, strategic isolation, and thinly veiled suspicion. Its aggressive annexation of Eplem territory has not only ignited a bitter standoff with Eplem, complete with militarized borders and frozen diplomacy, but has also rattled the rest of Abrigar. Neighboring nations now regard Arutu as a volatile power, wary of its ambitions and hesitant to engage beyond cautious formalities. Trade has dwindled, alliances have cooled, and Arutu stands increasingly alone—armed, unrepentant, and viewed as a growing threat in an already fragile region. 
 
-The new regime, though, under General Dorian Blackheart, seems to be cooling down the tension, bringing a surprising lack of hostility from the militaristic nation. 
+The new regime, though, seems to be cooling down the tension, bringing a surprising lack of hostility from the militaristic nation. 
 </div>
 
 <div className="c2">
@@ -101,7 +103,7 @@ The new regime, though, under General Dorian Blackheart, seems to be cooling dow
 
   The manor is constructed from dark, weathered stone, its walls rising high and crowned with a series of centralized towers that hint at its defensive capabilities. Narrow, slit-like windows cast long, ominous shadows across the meticulously manicured grounds, where clipped hedges form intricate, geometric patterns. A long, gravel driveway winds its way up to the imposing double doors, flanked by two stone gargoyles perched menacingly.
 
-  Inside, the manor is a labyrinth of opulent chambers, each adorned with rich tapestries, dark wood paneling, and furnishings that hint at a life of wealth and power. The air is thick with the scent of expensive woods, polished metals, and something faintly acrid – a lingering hint of the gunpowder used to forge the General's reputation.
+  Inside, the manor is a labyrinth of opulent chambers, each adorned with rich tapestries, dark wood paneling, and furnishings that hint at a life of wealth and power. The air is thick with the scent of expensive woods, polished metals, and something faintly acrid – a lingering hint of the gunpowder used to forge the old General's reputation.
 
   The manor is not just a residence; it is a symbol of Blackheart's authority and a testament to his wealth and influence. It is a place where he retreats to escape the pressures of governing Arutu, a place where he can indulge in his darker inclinations and plot his next moves.
 

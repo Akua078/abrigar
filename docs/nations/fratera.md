@@ -79,9 +79,9 @@ Fratera is known as a sister nation to Minera, the two engaging in much trade. M
 
   </div><div>
   ![Map of Stormwreck Isle](/img/nations/stormwreckMapWOTC.png)
-  <div className="tiny">This map provided by WOTC Module "Dragons of Stormwreck Isle". Ignore provided mainland as non-cannon to Abrigar, as well as the scale of the island. </div>
+  <div className="tiny">This map provided by WOTC Module "Dragons of Stormwreck Isle". Ignore provided mainland as non-canon to Abrigar, as well as the scale of the island. </div>
   ![Map of Stormwreck Isle](/img/nations/stormwreckMapOther.png)
-  <div className="tiny">This map from Abrigar Map v.8.0. Accurate to mainland and scale but shape non-cannon. </div>
+  <div className="tiny">This map from Abrigar Map v.8.0. Accurate to mainland and scale but shape non-canon. </div>
 </div>
 
 <div>
