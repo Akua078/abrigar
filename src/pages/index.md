@@ -35,6 +35,8 @@ It's important to remember that Abrigar is a world wholly unlike our own, filled
 
 <div>
 
+![Ano](/img/characters/leeFull.png)
+
 ## The Gods
 
 The existence of a God or Gods in our own world has been a subject of debate for tens of thousands of years. In Abrigar, though, gods are implied to have existed since time began, and live on time spans hardly imaginable to a mortal creature. Their presence is not usually direct, though their influence is undeniable through their vast ranks of clerics and paladins. Any who deny the existence of Gods in Abrigar are scoffed at as fools, and rightly so, as we might laugh at someone who believes the earth to be flat.
@@ -54,6 +56,10 @@ You may have noticed that years in Abrigar are denoted by the letters 'PC' or 'B
 This section will be updated eventually, so apologies for the absence of information. If you have a specific question you can ask your favorite Dungeon Master, but He might not be able to give you a straight answer until you discover for yourself what these letters mean.
 
 I have to have *some* secrets!
+
+![A Map of Abrigar](/img/homeMap.png)
+
+![The Abrigar Logo](/img/logo2.png)
 
 </div>
 
