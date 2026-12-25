@@ -14,41 +14,41 @@ import AbrigarHeader from '@site/src/components/AbrigarHeader';
   image="/img/groups/indexHeader.png"
 />
 
-Abrigar is a world full of people, who pledge loyalty to all walks of life. Bounty Hunters, Monster Slayers, Clerics, Devotees, Merchants, Cultists, and more band together to harvest the rewards of strength in numbers. This is a collection of those groups, some with a few members, some with many. 
+Abrigar is a world full of people, who pledge loyalty to all walks of life. Families, Bounty Hunters, Monster Slayers, Clerics, Devotees, Merchants, Cultists, and more band together to harvest the rewards of strength in numbers. This is a collection of those groups, some with a few members, some with many. 
 
 <div className = "c2">
-    <Link to="/docs/adventures/eternities_edge">
-    ![Eternities Edge](/img/buttons/eternitiesEdge.png)
+    <Link to="/docs/groups/theMalunianPantheon">
+    ![Eternities Edge](/img/buttons/malunianPantheon.png)
     </Link>
-    <Link to="/docs/adventures/royal_we">
-    ![Royal, We](/img/buttons/royalWe.png)
+    <Link to="/docs/groups/theDaganPantheon">
+    ![Royal, We](/img/buttons/daganPantheon.png)
     </Link>
-    <Link to="/docs/adventures/stormwreck_isle">
-    ![Stormwreck Isle](/img/buttons/stormwreckIsle.png)
+    <Link to="/docs/groups/theGinni">
+    ![Stormwreck Isle](/img/buttons/theGinni.png)
     </Link>
-    <Link to="/docs/adventures/swords_of_abrigar">
-    ![Swords of Abrigar](/img/buttons/swordsOfAbrigar.png)
+    <Link to="/docs/groups/theSeven">
+    ![Swords of Abrigar](/img/buttons/theSeven.png)
     </Link>
-    <Link to="/docs/adventures/hammer_of_destiny">
-    ![Eternities Edge](/img/buttons/hammerDestiny.png)
+    <Link to="/docs/groups/theIronSword">
+    ![Eternities Edge](/img/buttons/theIronSword.png)
     </Link>
-    <Link to="/docs/adventures/legacy_of_shadow">
-    ![Royal, We](/img/buttons/loS.png)
+    <Link to="/docs/groups/theCourtOfLaughter">
+    ![Royal, We](/img/buttons/theCourtOfLaughter.png)
     </Link>
-    <Link to="/docs/adventures/forge_of_the_false_father">
-    ![Stormwreck Isle](/img/buttons/falseFather.png)
+    <Link to="/docs/groups/theEverwinters">
+    ![Stormwreck Isle](/img/buttons/theEverwinters.png)
     </Link>
-    <Link to="/docs/adventures/medley_of_the_green_moon">
-    ![Swords of Abrigar](/img/buttons/greenMoon.png)
+    <Link to="/docs/groups/theMaddocks">
+    ![Swords of Abrigar](/img/buttons/theMaddocks.png)
     </Link>
-    <Link to="/docs/adventures/amethyst_blight">
-    ![Swords of Abrigar](/img/buttons/amethystBlight.png)
+    <Link to="/docs/groups/azureCorporation">
+    ![Swords of Abrigar](/img/buttons/azureCorp.png)
     </Link>
-    <Link to="/docs/adventures/skeleton_crew">
-    ![Swords of Abrigar](/img/buttons/skeletonCrew.png)
+    <Link to="/docs/groups/theVanguard">
+    ![Swords of Abrigar](/img/buttons/theVanguard.png)
     </Link>
-    <Link to="/docs/adventures/the_hungry_ones">
-    ![Swords of Abrigar](/img/buttons/hungryOnes.png)
+    <Link to="/docs/groups/theFangCollectors">
+    ![Swords of Abrigar](/img/buttons/theFangCollectors.png)
     </Link>
 </div>
 

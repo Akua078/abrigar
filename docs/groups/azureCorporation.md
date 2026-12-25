@@ -1,11 +1,11 @@
 ---
 sidebar_position: 1
-title: The Azure Cooperation
+title: The Azure Corporation
 ---
 
 <div className="standard">
 
-# The Azure Cooperation
+# The Azure Corporation
 
 <div className="c2">
 
