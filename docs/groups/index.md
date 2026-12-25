@@ -18,37 +18,37 @@ Abrigar is a world full of people, who pledge loyalty to all walks of life. Fami
 
 <div className = "c2">
     <Link to="/docs/groups/theMalunianPantheon">
-    ![Eternities Edge](/img/buttons/malunianPantheon.png)
+    ![The Malunian Pantheon](/img/buttons/malunianPantheon.png)
     </Link>
     <Link to="/docs/groups/theDaganPantheon">
-    ![Royal, We](/img/buttons/daganPantheon.png)
+    ![The Dagan Pantheon](/img/buttons/daganPantheon.png)
     </Link>
     <Link to="/docs/groups/theGinni">
-    ![Stormwreck Isle](/img/buttons/theGinni.png)
+    ![The Ginni](/img/buttons/theGinni.png)
     </Link>
     <Link to="/docs/groups/theSeven">
-    ![Swords of Abrigar](/img/buttons/theSeven.png)
+    ![The Seven](/img/buttons/theSeven.png)
     </Link>
     <Link to="/docs/groups/theIronSword">
-    ![Eternities Edge](/img/buttons/theIronSword.png)
+    ![The Iron Sword](/img/buttons/theIronSword.png)
     </Link>
     <Link to="/docs/groups/theCourtOfLaughter">
-    ![Royal, We](/img/buttons/theCourtOfLaughter.png)
+    ![The Court of Laughter](/img/buttons/theCourtOfLaughter.png)
     </Link>
     <Link to="/docs/groups/theEverwinters">
-    ![Stormwreck Isle](/img/buttons/theEverwinters.png)
+    ![The Everwinters](/img/buttons/theEverwinters.png)
     </Link>
     <Link to="/docs/groups/theMaddocks">
-    ![Swords of Abrigar](/img/buttons/theMaddocks.png)
+    ![The Maddocks](/img/buttons/theMaddocks.png)
     </Link>
     <Link to="/docs/groups/azureCorporation">
-    ![Swords of Abrigar](/img/buttons/azureCorp.png)
+    ![The Azure Corporation](/img/buttons/azureCorp.png)
     </Link>
     <Link to="/docs/groups/theVanguard">
-    ![Swords of Abrigar](/img/buttons/theVanguard.png)
+    ![The Vanguard](/img/buttons/theVanguard.png)
     </Link>
     <Link to="/docs/groups/theFangCollectors">
-    ![Swords of Abrigar](/img/buttons/theFangCollectors.png)
+    ![The Fang Collectors](/img/buttons/theFangCollectors.png)
     </Link>
 </div>
 

@@ -47,7 +47,7 @@ The World of Abrigar has a deep, rich history. Full of cataclysms, wars, charact
 <div>
   ### Proto-Uxbrid
 
-  Uxbrid's ruins are thought to have been originally built around this time, though civilizations in the archipelligo lived throughout history, and very likely before this. The Proto-Uxbridians were highly advanced for their time, and used strange magic that many wizards today still do not understand how to properly use. Their reach spread through modern Uxbrid, onto Anaxin, southern Kulcin, and even parts of Marso. 
+  Uxbrid's ruins are thought to have been originally built around this time, though civilizations in the archipelago lived throughout history, and very likely before this. The Proto-Uxbridians were highly advanced for their time, and used strange magic that many wizards today still do not understand how to properly use. Their reach spread through modern Uxbrid, onto Anaxin, southern Kulcin, and even parts of Marso. 
 
   Little is left of this time period outside what modern Uxbridian Archivists have managed to preserve. Their studies are critical to the understanding and cataloguing of both the early history of Uxbrid and of an understanding of the wider world at this time. 
 </div>
@@ -104,12 +104,12 @@ The World of Abrigar has a deep, rich history. Full of cataclysms, wars, charact
 <div>
   ### The Farith Rebellion
 
-  The Farith rebellion was a brutal and long war, lasting from 416 PC to 512 PC. Sometimes called the Century War, it arose from a schism in Balbian identity, a split between the icy north and the plains and forests of the mainland. While Farith is considered the winner, the war ended in a brutal battle at Droggor, which decimated the rebellion's forces, gaining the Balbian state the section of the mainland it stands with today. 
+  The Farith rebellion was a brutal and long war, lasting from 416 PC to 512 PC. Sometimes called the Century War, it arose from a schism in Balbian identity, a split between the icy north and the plains and forests of the mainland. While Farith is considered the winner, the war ended in a brutal battle at Texocolton, which decimated the rebellion's forces, gaining the Balbian state the section of the mainland it stands with today. 
 </div>
 <div>
   ### The Waste's Rebellion
 
-  In 425 PC, the Null Wastes rebelled after long standing tensions between the desert and the forests of Visia. Their attack was sudden and brutal, but the war after justified their quick attack. Atrocities were committed on both sides, the war only ending when Farith grew too tired to continue, and the Wastes began to starve. Now, a tenuous peace stands, though it could break at any moment. 
+  In 425 PC, the Null Wastes rebelled after long standing tensions between the desert and the forests of Visia. Their attack was sudden and brutal, but the war after justified their quick attack. Atrocities were committed on both sides, the war only ending when Visia grew too tired to continue, and the Wastes began to starve. Now, a tenuous peace stands, though it could break at any moment. 
 </div>
 <div>
   ### The Warcradle Division

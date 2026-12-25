@@ -42,7 +42,7 @@ These are two early attempts to create a new version of the bestiary header imag
 
 <div className="c_right">
 <div>
-This is an early image of the Trash Panda, back before it became a literal panda. They were originally meant to be a pun on the nickname for racoons, but later I decided it would be more horrifying if they were cuddly pandas at first glance. This very big gremlin is what remains of that early concept. 
+This is an early image of the Trash Panda, back before it became a literal panda. They were originally meant to be a pun on the nickname for raccoons, but later I decided it would be more horrifying if they were cuddly pandas at first glance. This very big gremlin is what remains of that early concept. 
 </div>
 <div>![Prototype Trash Panda](/img/extra/prototypeTrashPandaBG.png)</div>
 </div>
@@ -56,7 +56,7 @@ Similarly, this is an early design of The Red Hungry, from The Hungry Ones. This
 
 <div className="c_right">
 <div>
-This is an early image generated for the skiff fox. The final image didn't change much, but I like this image enough to not throw it away completely. It better reflects the more innocent nature of the skiff fox concept, being a mischevious pest rather than a cunning thief. 
+This is an early image generated for the skiff fox. The final image didn't change much, but I like this image enough to not throw it away completely. It better reflects the more innocent nature of the skiff fox concept, being a mischievous pest rather than a cunning thief. 
 </div>
 <div>![Prototype Trash Panda](/img/extra/prototypeSkiffFox.png)</div>
 </div>

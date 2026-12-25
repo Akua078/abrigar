@@ -8,7 +8,7 @@ import Vespon from '@site/static/img/Vespon.png';
 
 :::warning[Debug]
 <div className = "tech">
-This page is for website development purposes! This is where I test my code to make sure it works. Nothing here is considered cannon and nothing here was meant for player eyes. 
+This page is for website development purposes! This is where I test my code to make sure it works. Nothing here is considered canon and nothing here was meant for player eyes. 
 
 TLDR: Scram! But also how did you get here? 
 </div>

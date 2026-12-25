@@ -131,7 +131,7 @@ Winter's Giving is the poster child of holidays in Abrigar. Spirits of the feywi
 <div>
 ## Green Moon
 
-The last day of the year was not decided arbitrarily, less of a holiday, more of an annual natural disaster. Every 360 days, the lunar and solar cycles align, and magic grows strongest. The Moon is tainted green by the energy of the event, the weave itself spreading across the land. The fae roam free, a night of terror and dread for the unprepared, but a night of revelry and adrenaline for those who are ready. Many hunt the wild beasts that emerge, many are hunted by spirits both malicious and feral. This night goes by many names, The Fairy Hunt, The Green Moon, The Final Night, and more. One thing is sure. No one is safe tonight, not the material plane, and not the fairies that roam free.
+The last day of the year was not decided arbitrarily, less of a holiday, more of an annual natural disaster. Every year, on the last day of the year, the lunar and solar cycles align, and magic grows strongest. The Moon is tainted green by the energy of the event, the weave itself spreading across the land. The fae roam free, a night of terror and dread for the unprepared, but a night of revelry and adrenaline for those who are ready. Many hunt the wild beasts that emerge, many are hunted by spirits both malicious and feral. This night goes by many names, The Fairy Hunt, The Green Moon, The Final Night, and more. One thing is sure. No one is safe tonight, not the material plane, and not the fairies that roam free.
 </div>
 
 <div>

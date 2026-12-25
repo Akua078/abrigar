@@ -18,7 +18,7 @@ The Seven was a legendary adventuring party that wandered Abrigar long ago, arou
 ## Michael Maluna
 <div className="tiny"> Human Artificer </div>
 <figure>
-        ![Micheal Maluna](/img/characters/cards/michaelMaluna.png)
+        ![Michael Maluna](/img/characters/cards/michaelMaluna.png)
 </figure> 
 
 
@@ -42,7 +42,7 @@ Elijah acted naively, but with heart, acting as the emotional center of the grou
 
 <div>
 ## Marlamin Arulo
-<div className="tiny"> Human Artificer </div>
+<div className="tiny"> Elf Wizard </div>
 <figure>
         ![Marlamin Arulo](/img/characters/cards/marlaminArulo.png)
 </figure> 

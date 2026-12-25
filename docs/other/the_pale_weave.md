@@ -29,7 +29,7 @@ Where the 'normal' Weave is often seen as a plane of fabric or as a property of 
 <div>
 ## True Souls
 
-These are players, literally. When they inhabit a character, called a 'vessel' in this way, they may enter and interact with Abrigar. They exist purely in the pale weave as it makes its way through each and every fiber of every living being, pupperteering their chosen creatures like a horrific child playing with their toys. A True Soul may take any creature as a vessel, but only experienced or bold true souls attempt to inhabit the pale weave itself.  
+These are players, literally. When they inhabit a character, called a 'vessel' in this way, they may enter and interact with Abrigar. They exist purely in the pale weave as it makes its way through each and every fiber of every living being, puppeteering their chosen creatures like a horrific child playing with their toys. A True Soul may take any creature as a vessel, but only experienced or bold true souls attempt to inhabit the pale weave itself.  
 
 Calling a True Soul a God is like calling a King a celebrity: Insulting, inaccurate, and potentially fatal depending on the mood of the being you have offended. Where Gods in Abrigar fall short of  true omnipotence, True Souls prevail. But, you knew that already, didn't you?
 </div>

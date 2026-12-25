@@ -36,7 +36,7 @@ Despite its current challenges, Eplem remains a land of great potential. Its peo
   <div>
   ## Geography
 
-  Eplem is a land of stark contrasts, where lush forests and fertile plains and deep, treacherous valleys. The western border of the realm is marked by War, with the old Capta territory taken by Arutu, the remaining settlements on that half of the nation struggle after being cut off from their neighbors. 
+  Eplem is a land of stark contrasts, where lush forests and fertile plains and deep, treacherous valleys. The western border of the realm is marked by War, with the old Capta territory taken by Arutu. The remaining settlements on that half of the nation struggle after being cut off from their neighbors. 
 
   The eastern portion of Eplem is a patchwork of rolling hills and fertile plains, crisscrossed by rivers and dotted with charming villages and bustling cities. The land is rich and abundant, producing bountiful crops and supporting a thriving population.
 

@@ -14,7 +14,7 @@ import AbrigarHeader from '@site/src/components/AbrigarHeader';
 />
 
 <div className="intro">
-This page contains lots of homebrew stats and pictures, of items, artifacts, and the like that have been made for previous adventures, or readied for new ones. If you're curious, take a look around!
+This page contains lots of homebrew lore and pictures, of items, artifacts, and the like that have been made for previous adventures, or readied for new ones. If you're curious, take a look around!
 </div>
 
 <div className="c3">

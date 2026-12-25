@@ -10,7 +10,7 @@ hide_title: true
 
 <div className="tiny">(573 PC) </div>
 
-Four wayward Souls find themselves in an unlikely alliance, gathered to solve a mystery and to untangle a truly legendary mystery that haunts their collective past and present.
+Four wayward Souls find themselves in an unlikely alliance, gathered to untangle a truly legendary mystery that haunts their collective past and present.
 
 <div className="c4">
 

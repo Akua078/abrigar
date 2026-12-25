@@ -20,7 +20,7 @@ This section is for everything that doesn't fit cleanly anywhere else. From abov
 
 <div>
     <Link to="/docs/other/the_pale_weave">
-    ![Button](/img/buttons/thePaleWeave.png)
+    ![The Pale Weave](/img/buttons/thePaleWeave.png)
     </Link>
 </div>
 
@@ -28,13 +28,13 @@ This section is for everything that doesn't fit cleanly anywhere else. From abov
 
 <div>
     <Link to="/docs/other/table_rules">
-    ![Button](/img/buttons/tableRules.png)
+    ![Table Rules](/img/buttons/tableRules.png)
     </Link>
 </div>
 
 <div>
     <Link to="/docs/other/extra_goodies">
-    ![Button](/img/buttons/extraGoodies.png)
+    ![Extra Goodies](/img/buttons/extraGoodies.png)
     </Link>
 </div>
 

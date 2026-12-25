@@ -191,12 +191,12 @@ This ship's wheel is rumored to have belonged to a famous pirate lord, now yours
 
 
 <div>
-![The Kracken's Eye](/img/other/krackensEye.png)
+![The Kraken's Eye](/img/other/krackensEye.png)
 
-### The Kracken's Eye
+### The Kraken's Eye
 <div className="tiny"> Very Rare Hull Upgrade </div>
 
-The defeat of a Kracken is the pride of any good crew. So why not strap its legendary eye to the front of your hull, and make it work for you? This magic upgrade allows creatures in the crow's nest to telepathically link to the eye and hunt ships like the Kracken once did.
+The defeat of a Kraken is the pride of any good crew. So why not strap its legendary eye to the front of your hull, and make it work for you? This magic upgrade allows creatures in the crow's nest to telepathically link to the eye and hunt ships like the Kraken once did.
 
 [When a creature is in the crow's nest of this ship and is not incapacitated, they may form a telepathic link to the Kraken's Eye. When in this link, they are blind and deaf to their own senses, but may sense the direction and approximate distance to any vessel in the ocean in the range of 60 miles.]
 </div>

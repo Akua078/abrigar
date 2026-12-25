@@ -11,7 +11,7 @@ import AbrigarHeader from '@site/src/components/AbrigarHeader';
 <div className="tiny">(0 BC - 0 PC) </div>
 
 
-When six adventurers are called upon to save a world wholly unlike their own they must ban together to survive, to find out what happened to this place, to save the gods themselves, and to find their way home.
+When six adventurers are called upon to save a world wholly unlike their own they must band together to survive, to find out what happened to this place, to save the gods themselves, and to find their way home.
 
 <div className="c5">
 
