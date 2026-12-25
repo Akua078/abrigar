@@ -61,6 +61,8 @@ const sidebars = {
         id: 'groups/index',
       },
       items: [
+        'groups/theMalunianPantheon',
+        'groups/theDaganPantheon',
         'groups/azure_cooperation',
         'groups/theIronSword',
         'groups/theCourtOfLaughter',
