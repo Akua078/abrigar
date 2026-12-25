@@ -62,18 +62,20 @@ const sidebars = {
       },
       items: [
         'groups/azure_cooperation',
+        'groups/theIronSword',
+        'groups/theCourtOfLaughter',
+        'groups/theFangCollectors',
+        'groups/theSeven',
+        'groups/theVanguard',
+        'groups/theEverwinters',
+        'groups/theMaddocks',
       ],
     },
 
     {
-      type: 'category',
-      label: 'Characters',
-      items: [
-        'characters/index',
-        'characters/theSeven',
-        'characters/theEverwinters',
-        'characters/theMaddocks',
-      ],
+      type: 'doc',
+      id: 'characters/index',
+      label: 'Character Directory',
     },
 
     {

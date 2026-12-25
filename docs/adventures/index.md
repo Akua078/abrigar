@@ -30,25 +30,25 @@ Abrigar is a world full of danger and mystery. Thousands of individuals and grou
     ![Swords of Abrigar](/img/buttons/swordsOfAbrigar.png)
     </Link>
     <Link to="/docs/adventures/hammer_of_destiny">
-    ![Eternities Edge](/img/buttons/hammerDestiny.png)
+    ![Hammer of Destiny](/img/buttons/hammerDestiny.png)
     </Link>
     <Link to="/docs/adventures/legacy_of_shadow">
-    ![Royal, We](/img/buttons/loS.png)
+    ![Legacy of Shadow](/img/buttons/loS.png)
     </Link>
     <Link to="/docs/adventures/forge_of_the_false_father">
-    ![Stormwreck Isle](/img/buttons/falseFather.png)
+    ![Forge of th False Father](/img/buttons/falseFather.png)
     </Link>
     <Link to="/docs/adventures/medley_of_the_green_moon">
-    ![Swords of Abrigar](/img/buttons/greenMoon.png)
+    ![Medley of the Green Moon](/img/buttons/greenMoon.png)
     </Link>
     <Link to="/docs/adventures/amethyst_blight">
-    ![Swords of Abrigar](/img/buttons/amethystBlight.png)
+    ![Vanguard: The Amethyst Blight](/img/buttons/amethystBlight.png)
     </Link>
     <Link to="/docs/adventures/skeleton_crew">
-    ![Swords of Abrigar](/img/buttons/skeletonCrew.png)
+    ![Skeleton Crew](/img/buttons/skeletonCrew.png)
     </Link>
     <Link to="/docs/adventures/the_hungry_ones">
-    ![Swords of Abrigar](/img/buttons/hungryOnes.png)
+    ![The Hungry Ones](/img/buttons/hungryOnes.png)
     </Link>
 </div>
 

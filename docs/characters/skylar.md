@@ -12,7 +12,7 @@ displayed_sidebar: abrigarSidebar
 <div className="c_right">
 <div>
     <figure className="nrmlImage">
-        ![Iapyx Maluna](/img/characters/skylarFull.png)
+        ![Skylar](/img/characters/skylarFull.png)
     </figure> 
     Occupation: ?
 

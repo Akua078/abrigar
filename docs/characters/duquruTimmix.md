@@ -12,7 +12,10 @@ displayed_sidebar: abrigarSidebar
 <div className="c_right">
 <div>
     <figure className="nrmlImage">
-        ![Duquru Timmix](/img/characters/duquruFull1.png)
+    ![Duquru Timmix](/img/characters/duquruFull1.png)
+
+    
+    ![Duquru Timmix](/img/characters/duquruFull3.png)
     </figure> 
     Occupation: Member of the Vanguard
 

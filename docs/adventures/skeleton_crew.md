@@ -10,7 +10,7 @@ hide_title: true
 
 <div className="tiny">(573 PC) </div>
 
-<div className="c4">
+<div className="c3">
 
 <div>
     ![Roric Night-Vane](/img/characters/cards/roricNightvane.png)
@@ -34,14 +34,6 @@ hide_title: true
     Doreen Green
 
     Custom Lineage Swarmkeeper Ranger
-</div>
-
-<div>
-    ![Beff Jasos](/img/characters/cards/defaultPFP.png)
-
-    Beff Jasos
-
-    Fairy Mercantile Bard
 </div>
 
 </div>
