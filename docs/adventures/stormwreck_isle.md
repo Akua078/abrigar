@@ -17,7 +17,7 @@ A group of three heroes journey to Stormwreck Isle and free it from its scourges
 <div>
     ![Dorian Blackheart](/img/characters/cards/dorianBlackheart.png)
 
-    Dorian Blackheart
+    ### Dorian Blackheart
 
     Black Dragonborn Battle Master Fighter
 </div>
@@ -25,7 +25,7 @@ A group of three heroes journey to Stormwreck Isle and free it from its scourges
 <div>
     ![Ulthrak](/img/characters/cards/ulthrak.png)
 
-    Ulthrak
+   ### Ulthrak
 
     Tiefling Storm Sorcerer / Warlock of the Fiend 
 </div>
@@ -33,7 +33,7 @@ A group of three heroes journey to Stormwreck Isle and free it from its scourges
 <div>
     ![Dua Leapa](/img/characters/cards/duaLeapa.png)
 
-    Dua Leapa
+    ### Dua Leapa
 
     Half Elf College of Lore Bard
 </div>

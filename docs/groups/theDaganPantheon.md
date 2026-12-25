@@ -14,11 +14,13 @@ The Dagan Pantheon is a fairly uncommon pantheon in Abrigar. They embody aspects
 <div className="c2">
 
 <div>
+
+## Bisu
+
 <figure>
         ![Bisu](/img/characters/bisuFull.png)
 </figure> 
 
-## Bisu
 
 Bisu is the unofficial leader of the pantheon. She's the most powerful, only because of her relevance in Balbia. It is said she created many creatures of ice, and even that she converted the first tabaxis who found the ice into her loyal followers, and into the first snow leopard tabaxis. 
 
@@ -28,11 +30,12 @@ She is known for her colors, and her devout often use the rich pigments of rare 
 </div>
 
 <div>
+
+## Dahhk
+
 <figure>
         ![Dahhk](/img/characters/dahhkFull.png)
 </figure> 
-
-## Dahhk
 
 Dahhk is a nightmare given form, a god of chaos and sand. He rules the Null Wastes as a devil speeding through the dunes, faster than any fox, more deadly than any storm. Those who pray to him pray for mercy, and receive nothing. 
 
@@ -41,11 +44,12 @@ Dahhk's domain is opposite of Bisu's, hot, dry sand. His worship is little, his 
 </div>
 
 <div>
+
+## Lee
+
 <figure>
         ![Lee](/img/characters/leeFull.png)
 </figure> 
-
-## Lee
 
 Lee is a goddess born from the first tide that touched moonlight, a sovereign of deep waters and quiet inevitability. Where others roar for attention, she moves with the patience of the sea itself, shaping shores and swallowing stone without ever raising her voice.
 
@@ -58,11 +62,12 @@ She almost never appears as a humanoid figure. Her form is seen in towering wall
 </div>
 
 <div>
-<figure>
-        ![Bisu](/img/characters/iloFull.png)
-</figure> 
 
 ## Ilo
+
+<figure>
+        ![Bisu](/img/characters/iloFull.png)
+</figure>
 
 Ilo is the oldest patience in Abrigar, a god who has never once been in a hurry. Where Bisu commands and Dahhk devours, Ilo simply continues, growth and rot treated as the same breath, in and out, forever. Farmers who till composted soil, midwives who bury the afterbirth beneath a sapling, the old who choose to be buried standing so a tree might grow through them, all of this is Ilo's quiet doctrine: nothing is wasted, nothing is wasted, nothing is wasted.
 

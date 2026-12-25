@@ -21,7 +21,7 @@ We are the Vanguard. We are a self-governed, elite alliance of powerhouses. We d
 <div>
     ![Duquru Timmix](/img/characters/cards/duquruTimmix.png)
 
-    Duquru Timmix
+    ### Duquru Timmix
 
     Half Elf Hexblade Warlock / College of Choreography Bard
 </div>
@@ -29,7 +29,7 @@ We are the Vanguard. We are a self-governed, elite alliance of powerhouses. We d
 <div>
     ![Orro Elasi](/img/characters/cards/orroElasi.png)
 
-    Orro Elasi
+    ### Orro Elasi
 
     Geleton Arcane Archer Fighter
 </div>
@@ -37,7 +37,7 @@ We are the Vanguard. We are a self-governed, elite alliance of powerhouses. We d
 <div>
     ![Sszathra Zorai](/img/characters/cards/defaultPFP.png)
 
-    Sszathra Zorai
+    ### Sszathra Zorai
 
     Yuan-Ti Half-blood Carrion Raven Barbarian / Fighter
 </div>
@@ -45,7 +45,7 @@ We are the Vanguard. We are a self-governed, elite alliance of powerhouses. We d
 <div>
     ![Styx Mors](/img/characters/cards/styxMors.png)
 
-    Styx Mors
+    ### Styx Mors
 
     Tabaxi Twilight Cleric
 </div>

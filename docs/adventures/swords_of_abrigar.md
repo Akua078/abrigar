@@ -17,7 +17,7 @@ Four adventurers find themselves thrown together on a wild journey, each to thei
 <div>
     ![Dorian Blackheart](/img/characters/cards/dorianBlackheart.png)
 
-    Dorian Blackheart
+    ### Dorian Blackheart
 
     Black Dragonborn Battle Master Fighter
 </div>
@@ -25,7 +25,7 @@ Four adventurers find themselves thrown together on a wild journey, each to thei
 <div>
     ![Ulthrak](/img/characters/cards/ulthrak.png)
 
-    Ulthrak
+    ### Ulthrak
 
     Tiefling Storm Sorcerer / Warlock of the Fiend 
 </div>
@@ -33,7 +33,7 @@ Four adventurers find themselves thrown together on a wild journey, each to thei
 <div>
     ![Dua Leapa](/img/characters/cards/duaLeapa.png)
 
-    Dua Leapa
+    ### Dua Leapa
 
     Half Elf College of Lore Bard
 </div>
@@ -41,7 +41,7 @@ Four adventurers find themselves thrown together on a wild journey, each to thei
 <div>
     ![Moon Meadows](/img/characters/cards/moonMeadows.png)
 
-    Moon Meadows
+    ### Moon Meadows
 
     Eladrin Circle of Wildfire Druid
 </div>

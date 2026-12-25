@@ -15,7 +15,7 @@ hide_title: true
 <div>
     ![Roric Night-Vane](/img/characters/cards/roricNightvane.png)
 
-    Roric Night-Vane
+    ### Roric Night-Vane
 
     Harengon Swashbuckler Rogue
 </div>
@@ -23,7 +23,7 @@ hide_title: true
 <div>
     ![Alasha Kaloa](/img/characters/cards/alashaKaloa.png)
 
-    Alasha Kaloa
+    ### Alasha Kaloa
 
     Triton Tempest Domain Cleric
 </div>
@@ -31,7 +31,7 @@ hide_title: true
 <div>
     ![Doreen Green](/img/characters/cards/doreenGreen.png)
 
-    Doreen Green
+    ### Doreen Green
 
     Custom Lineage Swarmkeeper Ranger
 </div>

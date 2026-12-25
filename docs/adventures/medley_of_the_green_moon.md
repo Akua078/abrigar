@@ -18,7 +18,7 @@ hide_title: true
 <div>
     ![Orpheus](/img/characters/cards/orpheus.png)
 
-    Orpheus
+    ### Orpheus
 
     Human Hexblade Warlock
 </div>
@@ -26,7 +26,7 @@ hide_title: true
 <div>
     ![Jazanna](/img/characters/cards/jazanna.png)
 
-    Jazanna
+    ### Jazanna
 
     Wood Elf Lycan Blood Hunter
 </div>
@@ -34,7 +34,7 @@ hide_title: true
 <div>
     ![The Pimp Reaper](/img/characters/cards/pimpReaper.png)
 
-    The Pimp Reaper
+    ### The Pimp Reaper
 
     Wood Elf Lycan Blood Hunter
 </div>
@@ -42,7 +42,7 @@ hide_title: true
 <div>
     ![Viggo Cruz](/img/characters/cards/viggoCruz.png)
 
-    Viggo Cruz
+    ### Viggo Cruz
 
     Human Kensei Monk
 </div>
@@ -50,7 +50,7 @@ hide_title: true
 <div>
     ![Threuxda Eylish](/img/characters/cards/defaultPFP.png)
 
-    Threuxda Eylish
+    ### Threuxda Eylish
 
     Human Rogue
 </div>

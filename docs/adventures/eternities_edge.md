@@ -16,7 +16,7 @@ A group of five traitors travel to some rock and get one of their own killed for
     <div>
         ![Zephyr](/img/characters/cards/defaultPFP.png)
 
-        Zephyr
+        ### Zephyr
 
         Air Genasi Monk
     </div>
@@ -24,7 +24,7 @@ A group of five traitors travel to some rock and get one of their own killed for
     <div>
         ![Chris](/img/characters/cards/defaultPFP.png)
 
-        Chris
+        ### Chris
 
         Human Bard
     </div>
@@ -32,7 +32,7 @@ A group of five traitors travel to some rock and get one of their own killed for
     <div>
         ![Lathleg](/img/characters/cards/defaultPFP.png)
 
-        Lathleg
+        ### Lathleg
 
         Half Elf Wizard
     </div>
@@ -40,7 +40,7 @@ A group of five traitors travel to some rock and get one of their own killed for
     <div>
         ![Alex](/img/characters/cards/defaultPFP.png)
 
-        Alex
+        ### Alex
 
         Aasimar Paladin
     </div>

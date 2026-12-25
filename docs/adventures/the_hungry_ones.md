@@ -18,7 +18,7 @@ hide_title: true
 <div>
     ![Sekhem](/img/characters/cards/sekhem.png)
 
-    Sekhem
+    ### Sekhem
 
     Custom Lineage Echo Knight Fighter
 </div>
@@ -26,7 +26,7 @@ hide_title: true
 <div>
     ![Mako Bishop](/img/characters/cards/makoBishop.png)
 
-    Mako Bishop
+    ### Mako Bishop
 
     Human Beastborne Ranger
 </div>
@@ -34,7 +34,7 @@ hide_title: true
 <div>
     ![Raskall](/img/characters/cards/defaultPFP.png)
 
-    Raskall
+    ### Raskall
 
     Human Path of the World Tree Barbarian
 </div>
@@ -42,7 +42,7 @@ hide_title: true
 <div>
     ![Zandorel](/img/characters/cards/defaultPFP.png)
 
-    Zandorel
+    ### Zandorel
 
     Aasimar Life Domain Cleric
 </div>
@@ -50,7 +50,7 @@ hide_title: true
 <div>
     ![John Smith](/img/characters/cards/johnSmith.png)
 
-    John Smith
+    ### John Smith
 
     Human Fighter
 </div>

@@ -18,7 +18,7 @@ When six adventurers are called upon to save a world wholly unlike their own the
     <div>
         ![Zephyr](/img/characters/cards/defaultPFP.png)
 
-        Zephyr
+        ### Zephyr
 
         Air Genasi Monk
     </div>
@@ -26,7 +26,7 @@ When six adventurers are called upon to save a world wholly unlike their own the
     <div>
         ![Sir Chris P.](/img/characters/cards/defaultPFP.png)
 
-        Sir Chris P.
+        ### Sir Chris P.
 
         Human Bard / Paladin
     </div>
@@ -34,7 +34,7 @@ When six adventurers are called upon to save a world wholly unlike their own the
     <div>
         ![Lathleg](/img/characters/cards/defaultPFP.png)
 
-        Lathleg
+        ### Lathleg
 
         Half Elf Wizard
     </div>
@@ -42,14 +42,14 @@ When six adventurers are called upon to save a world wholly unlike their own the
     <div>
         ![Alex](/img/characters/cards/defaultPFP.png)
 
-        Alex
+        ### Alex
 
         Aasimar Paladin
     </div>
     <div>
         ![Astrid](/img/characters/cards/defaultPFP.png)
 
-        Astrid
+        ### Astrid
 
         Wood Elf Druid
     </div>

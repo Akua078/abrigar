@@ -21,8 +21,8 @@ function CharacterCard({ character }) {
 
       <div className={styles.cardContent}>
         <h2>{character.name}</h2>
-        <p className={styles.role}>{character.role}</p>
-        <p>{character.summary}</p>
+        <p className={styles.basics}>{character.basics}</p>
+        <p>{character.desc}</p>
       </div>
     </Link>
   );
@@ -36,8 +36,8 @@ export default function CharacterDirectory() {
 
     return [
       character.name,
-      character.role,
-      character.summary,
+      character.basics,
+      character.desc,
     ].some((field) => field.toLowerCase().includes(query));
   });
 

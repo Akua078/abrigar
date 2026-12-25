@@ -17,7 +17,7 @@ Hired by General Blackheart, four adventurers journey into a deep forest to retr
 <div>
     ![Iapyx Maluna](/img/characters/cards/iapyxMaluna.png)
 
-    Iapyx Maluna
+    ### Iapyx Maluna
 
     Warforged Armorer Artificer
 </div>
@@ -25,7 +25,7 @@ Hired by General Blackheart, four adventurers journey into a deep forest to retr
 <div>
     ![Empira](/img/characters/cards/empira.png)
 
-    Empira
+    ### Empira
 
     Tiefling Way of the Open Hand Monk
 </div>
@@ -33,7 +33,7 @@ Hired by General Blackheart, four adventurers journey into a deep forest to retr
 <div>
     ![Rodney Fizzlebottom](/img/characters/cards/rodneyFizzlebottom.png)
 
-    Rodney Fizzlebottom
+    ### Rodney Fizzlebottom
 
     Half Orc Beast Barbarian
 </div>
@@ -41,7 +41,7 @@ Hired by General Blackheart, four adventurers journey into a deep forest to retr
 <div>
     ![Styx Mors](/img/characters/cards/styxMors.png)
 
-    Styx Mors
+    ### Styx Mors
 
     Tabaxi Twilight Cleric
 </div>

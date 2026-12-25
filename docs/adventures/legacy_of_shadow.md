@@ -17,7 +17,7 @@ Four wayward Souls find themselves in an unlikely alliance, gathered to solve a 
 <div>
     ![Cyris Go'el](/img/characters/cards/cyrisGoel.png)
 
-    Cyris Go'el
+    ### Cyris Go'el
 
     Air Genasi Gloom Stalker Ranger
 </div>
@@ -25,7 +25,7 @@ Four wayward Souls find themselves in an unlikely alliance, gathered to solve a 
 <div>
     ![Aatrox Menethil](/img/characters/cards/aatroxMenethil.png)
 
-    Aatrox Menethil
+    ### Aatrox Menethil
 
     Aasimar Life Domain Cleric / Warlock
 </div>
@@ -33,7 +33,7 @@ Four wayward Souls find themselves in an unlikely alliance, gathered to solve a 
 <div>
     ![Catastrophe Maddock](/img/characters/cards/catastropheMaddock.png)
 
-    Catastrophe Maddock
+    ### Catastrophe Maddock
 
     Human Artillerist Artificer
 </div>
@@ -41,7 +41,7 @@ Four wayward Souls find themselves in an unlikely alliance, gathered to solve a 
 <div>
     ![Empira](/img/characters/cards/empira.png)
 
-    Empira
+    ### Empira
 
     Tiefling Way of the Open Hand Monk
 </div>

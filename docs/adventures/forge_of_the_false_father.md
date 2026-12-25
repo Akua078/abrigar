@@ -17,7 +17,7 @@ Four adventurers are hired for a pivotal mission. Informed that a dangerous Ginn
 <div>
     ![Qidi Everwinter](/img/characters/cards/qidiEverwinter.png)
 
-    Qidi Everwinter
+    ### Qidi Everwinter
 
     Abrigarian Snow Tabaxi Steel Hawk Fighter
 </div>
@@ -25,7 +25,7 @@ Four adventurers are hired for a pivotal mission. Informed that a dangerous Ginn
 <div>
     ![Kristoff Kringle](/img/characters/cards/kristoffKringle.png)
 
-    Kristoff Kringle
+    ### Kristoff Kringle
 
     Goliath Conquest Paladin
 </div>
@@ -33,7 +33,7 @@ Four adventurers are hired for a pivotal mission. Informed that a dangerous Ginn
 <div>
     ![Jazanna](/img/characters/cards/jazanna.png)
 
-    Jazanna
+    ### Jazanna
 
     Wood Elf Lycan Blood Hunter
 </div>
@@ -41,7 +41,7 @@ Four adventurers are hired for a pivotal mission. Informed that a dangerous Ginn
 <div>
     ![Krawlo Slate](/img/characters/cards/krawloSlate.png)
 
-    Krawlo Slate
+    ### Krawlo Slate
 
     Kenku Paladin / Phantom Rogue
 </div>

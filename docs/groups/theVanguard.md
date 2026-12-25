@@ -27,7 +27,7 @@ The Vanguard is a group of powerful adventurers that answer to no higher power. 
 
 <div>
 ## Styx Mors
-<div className="tiny"> Human Sorcerer / Wizard </div>
+<div className="tiny"> Tabaxi Life Cleric </div>
 <figure>
         ![Styx Mors](/img/characters/cards/styxMors.png)
 </figure> 
@@ -36,7 +36,7 @@ The Vanguard is a group of powerful adventurers that answer to no higher power. 
 
 <div>
 ## Orro Elasi
-<div className="tiny"> Human Artificer </div>
+<div className="tiny"> Geleton Arcane Archer </div>
 <figure>
         ![Orro Elasi](/img/characters/cards/orroElasi.png)
 </figure> 
