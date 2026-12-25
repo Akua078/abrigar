@@ -23,7 +23,7 @@ Abrigar is a huge place, full of hundreds of unique foods, spices, tastes and de
   ![Rock Root](/img/world/rockRoot.png)
   ## "Rock Roots"
 
-  Rock Roots are known for their tough exterior, comparable to stone in durability. They appear as ordinary rocks, but on the inside carry a small amount of nutrients. They grow frequently in The Forbidden Peaks and in the Fraguan Range, and are often the last resort for miners and travelers who have run out of food, though only the desperate go for them.
+  Rock Roots are known for their tough exterior, comparable to stone in durability. They appear as ordinary rocks, but on the inside carry a small amount of nutrients. They grow frequently in The Forgotten Peaks and in the Fraguan Range, and are often the last resort for miners and travelers who have run out of food, though only the desperate go for them.
   </div>
   <div>
   ![Hell Peppers](/img/world/hellPeppers.png)

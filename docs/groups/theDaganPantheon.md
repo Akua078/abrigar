@@ -69,9 +69,9 @@ She almost never appears as a humanoid figure. Her form is seen in towering wall
         ![Bisu](/img/characters/iloFull.png)
 </figure>
 
-Ilo is the oldest patience in Abrigar, a god who has never once been in a hurry. Where Bisu commands and Dahhk devours, Ilo simply continues, growth and rot treated as the same breath, in and out, forever. Farmers who till composted soil, midwives who bury the afterbirth beneath a sapling, the old who choose to be buried standing so a tree might grow through them, all of this is Ilo's quiet doctrine: nothing is wasted, nothing is wasted, nothing is wasted.
+Ilo is the oldest patience in Abrigar, a goddess who has never once been in a hurry. Where Bisu commands and Dahhk devours, Ilo simply continues, growth and rot treated as the same breath, in and out, forever. Farmers who till composted soil, midwives who bury the afterbirth beneath a sapling, the old who choose to be buried standing so a tree might grow through them, all of this is Ilo's quiet doctrine: nothing is wasted, nothing is wasted, nothing is wasted.
 
-Ilo has no fixed form. Some say Ilo appears as a slow shifting mass of vines and orchids reclaiming an old ruin. Others say Ilo is glimpsed as a swarm of moths lit faintly green, moving as one creature through the dark canopy. A few claim Ilo has no shape at all, and is simply the smell of wet soil after rain — proof enough of a god who needs no altar to be believed in.
+Ilo has no fixed form. Some say She appears as a slow shifting mass of vines and orchids reclaiming an old ruin. Others say Ilo is glimpsed as a swarm of moths lit faintly green, moving as one creature through the dark canopy. A few claim Ilo has no shape at all, and is simply the smell of wet soil after rain — proof enough of a god who needs no altar to be believed in.
 
 Worship of Ilo asks for nothing loud. No fire, no blood, no bells. Offerings are buried, not burned — first fruits, milk teeth, the ashes of the dead — returned to the ground rather than raised to the sky. It's said that to truly pray to Ilo, one must be willing to rot a little themselves.
 

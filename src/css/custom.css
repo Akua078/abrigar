@@ -338,47 +338,50 @@ figure img {
   text-align: center;
 }
 
-/* Item Catalogue - - - - - - - - - - - - - - - - - - - - - - Item Catalogue */
-
-/* Item entry */
+/* Item Catalogue */
 .item-entry {
   display: grid;
-  grid-template-columns: 180px 1fr 140px;
-  gap: 18px;
+  grid-template-columns: minmax(150px, 0.35fr) minmax(0, 1fr);
+  grid-template-areas:
+    "info description"
+    "price description";
+  column-gap: 20px;
+  row-gap: 8px;
   align-items: start;
-  margin: 0 0 35px 0;
+  margin: 0 0 30px 0;
 }
 
-/* Item name + rarity/details */
 .item-info {
+  grid-area: info;
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 5px;
 }
 
 .item-title {
   color: #d65cff;
   font-weight: bold;
-  font-size: 1.15rem;
+  font-size: 1rem;
   margin: 0;
 }
 
 .item-subtitle {
-  font-size: 0.85rem;
+  font-size: 0.8rem;
   margin: 0;
 }
 
-/* Description */
 .item-description {
+  grid-area: description;
   margin: 0;
-  line-height: 1.45;
+  line-height: 1.5;
+  font-size: 0.95rem;
 }
 
-/* Price */
 .item-price {
+  grid-area: price;
   margin: 0;
-  white-space: nowrap;
-  text-align: left;
+  font-size: 0.85rem;
+  opacity: 0.8;
 }
 
 
@@ -394,6 +397,10 @@ figure img {
     gap: 1rem;
   }
   .c4 {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .c5 {
     grid-template-columns: 1fr;
     gap: 1rem;
   }

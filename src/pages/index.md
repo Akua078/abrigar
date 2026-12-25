@@ -17,7 +17,7 @@ import Link from '@docusaurus/Link';
 />
 
 
-Welcome, wandering Soul, to Abrigar.
+## Welcome, wandering Soul, to Abrigar.
 
 This site serves as a living archive of the world of Abrigar. Within these pages you will find its history, cultures, myths, conflicts, and the forces that have shaped it. Think of it as a public record of what is known, studied, and believed within the world itself. 
 The information here reflects what a well-read scholar or attentive citizen of Abrigar might reasonably know. Secrets uncovered through specific campaigns or individual characters are treated differently, and are noted as such when applicable. 

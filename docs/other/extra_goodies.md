@@ -25,7 +25,7 @@ Obviously.
 <div className="intro">
 Hello Wandering Souls, this is your dungeon master speaking. I've been creating Abrigar for years now, and a lot of good ideas have come and gone. Many made it into Abrigar properly, some exist only on the website, some only in our hearts, and some not at all. This page is dedicated to those ideas that were half finished before being discarded, those fun little things that pile up as scraps of a bygone day. As well, this page has many images for your entertainment, such as full versions of many images you can find elsewhere on this site, unused images, concept art, and more.
 
-I don't think it needs to be said, but things on this page are not considered cannon. 
+I don't think it needs to be said, but things on this page are not considered canon. 
 
 This is the cutting room floor, bared for your amusement. Enjoy! - Akua
 </div>

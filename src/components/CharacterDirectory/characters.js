@@ -90,7 +90,7 @@ const characters = [
     basics: "Adventurer",
     desc: "Acolyte of the Sand",
     image: "/img/characters/cards/sekhem.png",
-    path: "/docs/characters/sekham",
+    path: "/docs/adventures/the_hungry_ones",
   },
   {
     name: "Catastrophe Maddock",
@@ -272,14 +272,14 @@ const characters = [
     basics: "Demonic Warlord",
     desc: "Tiefling Storm Sorcerer",
     image: "/img/characters/cards/ulthrak.png",
-    path: "/docs/adventures/stormwreck_isle#ulthrak",
+    path: "/docs/adventures/stormwreck_isle",
   },
   {
     name: "Dua Leapa",
     basics: "Half Elf Bard",
     desc: "A well liked bard in Stellae",
     image: "/img/characters/cards/duaLeapa.png",
-    path: "/docs/adventures/stormwreck_isle#ulthrak",
+    path: "/docs/adventures/stormwreck_isle",
   },
   {
     name: "Moon Meadows",

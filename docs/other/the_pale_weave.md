@@ -58,7 +58,7 @@ Elementals, Skeletons, Ghosts, Specters and more are examples of the exact oppos
 
 ## Planes of Existence 
 
-Abrigar is a great land, full of a wide variety of people. Beyond that, though, exist several other planes of existence. Listed here are the most significant, though understand that countless planes exist. Thousands of Demiplanes are created by powerful wizards, and sub-planes of major planes are a common occurrence. As in most 
+Abrigar is a great land, full of a wide variety of people. Beyond that, though, exist several other planes of existence. Listed here are the most significant, though understand that countless planes exist. Thousands of Demiplanes are created by powerful wizards, and sub-planes of major planes are a common occurrence.
 
 <div className="c2">
 <div>

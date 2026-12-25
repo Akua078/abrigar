@@ -28,7 +28,7 @@ The World of Abrigar is a massive one, full of life and danger. Hills and trees,
 <div>
     ## Anaxin Jungle Rose
 
-    The Anaxin Jungle Lily is the national flower of Gacte, and a mythical flower in its own right. Legend says it blooms in the deepest hidden corners of the jungle only briefly under the full moon, and otherwise hides its beauty. Most believe it does not exist. It is said to have incredible healing abilities, and that it can bring a person back from the dead, though no such account has ever been verified. 
+    The Anaxin Jungle Rose is the national flower of Gacte, and a mythical flower in its own right. Legend says it blooms in the deepest hidden corners of the jungle only briefly under the full moon, and otherwise hides its beauty. Most believe it does not exist. It is said to have incredible healing abilities, and that it can bring a person back from the dead, though no such account has ever been verified. 
 </div>
 
 </div>

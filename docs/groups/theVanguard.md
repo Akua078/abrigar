@@ -47,7 +47,7 @@ The Vanguard is a group of powerful adventurers that answer to no higher power. 
 <Link to="/docs/characters/duquruTimmix">
     ## Duquru Timmix
 </Link>
-<div className="tiny"> Human Sorcerer / Wizard </div>
+<div className="tiny"> Half Elf Warlock / Bard </div>
 <figure>
         ![Duquru Timmix](/img/characters/cards/duquruTimmix.png)
 </figure> 
