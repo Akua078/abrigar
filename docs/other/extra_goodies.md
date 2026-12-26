@@ -80,6 +80,15 @@ These are the images used on the 'people' page. On that page, I made the artisti
 This is the image used for the Maddocks, as they appear in their cards (the little images that appear in the character directory). I didn't use this one for the main Maddocks page because I didn't like the golden clothes they're all decked out in. I wanted to keep more to the rugged leather style rather than making them come off as some brutalist royal family. 
 </div>
 
+<div className="c_right">
+<div>
+This is the prototype to the Abrigar Logo, which was used up until the last day of development before launch! 
+
+I didn't like how the blue at the bottom faded at an odd spot, nor the thin feeling of it. I traded it for the current one to feel stronger, and more imposing. 
+</div>
+<div>![Prototype Abrigar Logo](/img/extra/prototypeLogo.png)</div>
+</div>
+
 ## Old Map Versions
 
 This is a collection of older versions of the map, mostly here for shock value. Abrigar has come a long way. This is how it began. Some of these are cut off, some are without labels or proper version numbers, and the colors are all over the place. The beauty of creating a world fill of chaos. 
